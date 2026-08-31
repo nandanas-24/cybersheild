@@ -1,6 +1,56 @@
 <div align="center">
 </div>
+Fake Social Media Profile Detection & Reporting.
 
+An Android-based cybersecurity application designed to detect potentially fake or impersonated social media profiles and help users report suspicious accounts.
+
+Fake profiles and online impersonation are increasingly used for spam, scams, fraud, and distribution of inappropriate or illegal content. This project aims to provide a technology-driven approach for identifying suspicious social media profiles and assisting users and investigative agencies in taking appropriate action.
+
+🚀 Features
+🔎 Fake Profile Detection – Analyze social media profiles to identify potentially suspicious or fake accounts.
+🛡️ Impersonation Detection – Help identify accounts that may be pretending to be legitimate individuals or organizations.
+🚨 Suspicious Profile Reporting – Provide a mechanism to report detected suspicious profiles.
+📷 Camera Integration – Supports camera-based functionality for profile/content analysis.
+📍 Location Services – Location-aware functionality for relevant reporting and investigation workflows.
+🔐 Secure Authentication – User authentication with Google/Firebase services.
+☁️ Cloud Data Storage – Firebase Firestore integration for storing application data.
+🤖 AI Integration – Firebase AI capabilities for intelligent analysis.
+💾 Local Data Management – Room and DataStore for efficient local storage.
+
+🛠️ Tech Stack
+Kotlin
+Jetpack Compose
+Android SDK
+Material 3
+Firebase
+Firebase Authentication
+Cloud Firestore
+Firebase AI
+Firebase App Check
+Room Database
+Retrofit + Moshi
+Kotlin Coroutines
+CameraX
+Google Play Services Location
+Jetpack Navigation Compose
+
+The project uses modern Android tooling, including Kotlin 2.2.10, Jetpack Compose, Room, Retrofit, CameraX, Firebase, and related Android libraries.
+
+🏗️ Project Goal
+
+The goal of this project is to provide a cybersecurity-focused mobile solution for identifying and reporting fake social media profiles, helping reduce online impersonation, scams, spam, and other forms of social-media abuse.
+
+🎯 Target Users
+Social media users
+Cybersecurity researchers
+Crime investigation teams
+Cybercrime departments
+Organizations dealing with online impersonation and fraud
+
+📱 Platform
+Android Application
+
+Built using Kotlin and Jetpack Compose with modern Android development practices.
 This contains everything you need to run your app locally.
 
 
