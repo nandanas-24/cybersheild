@@ -17,7 +17,7 @@ Fake profiles and online impersonation are increasingly used for spam, scams, fr
 🤖 AI Integration – Firebase AI capabilities for intelligent analysis.
 💾 Local Data Management – Room and DataStore for efficient local storage.
 
-🛠️ Tech Stack
+🛠️ Tech Stack:-->
 Kotlin
 Jetpack Compose
 Android SDK
