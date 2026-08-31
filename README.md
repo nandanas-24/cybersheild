@@ -2,6 +2,7 @@
 </div>
 Fake Social Media Profile Detection & Reporting.
 
+
 An Android-based cybersecurity application designed to detect potentially fake or impersonated social media profiles and help users report suspicious accounts.
 
 Fake profiles and online impersonation are increasingly used for spam, scams, fraud, and distribution of inappropriate or illegal content. This project aims to provide a technology-driven approach for identifying suspicious social media profiles and assisting users and investigative agencies in taking appropriate action.
